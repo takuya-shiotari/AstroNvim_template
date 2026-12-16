@@ -101,6 +101,11 @@ return {
     event = { "BufReadPre", "BufNewFile" },
   },
   {
+    -- Neovim detects *.scpt / *.applescript as "applescript" but ships no syntax file for it.
+    "mityu/vim-applescript",
+    ft = "applescript",
+  },
+  {
     "github/copilot.vim",
     lazy = false,
     config = function() vim.g.copilot_no_tab_map = true end,
